@@ -1,5 +1,5 @@
 # Hi 👋, I'm k1rpit 
-
+![Plan 9]https://skillicons.dev/icons?i=all
 ### 👋 About Me
 - 👦 **Age:** Under 18 y.o.
 - 🛡️ **Interests:** Deeply into **CyberSecurity**, Ethical Hacking & InfoSec
@@ -8,7 +8,7 @@
 - 🎯 **Next Goal:** Moving towards low-level security with **C** **or** **GO**
 
 ---
-https://skillicons.dev/icons?i=all
+
 ![Demo Scan](demo.gif)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=k1rpit&label=Profile%20views&color=0e75b6&style=flat" alt="k1rpit" /> </p>
