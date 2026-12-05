@@ -1,5 +1,5 @@
 # Hi 👋, I'm k1rpit 
-https://skillicons.dev/icons?i=plan9
+![os](https://skillicons.dev/icons?i=plan9)
 ### 👋 About Me
 - 👦 **Age:** Under 18 y.o.
 - 🛡️ **Interests:** Deeply into **CyberSecurity**, Ethical Hacking & InfoSec
