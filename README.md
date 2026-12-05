@@ -8,7 +8,7 @@
 - 🎯 **Next Goal:** Moving towards low-level security with **C** **or** **GO**
 
 ---
-
+https://skillicons.dev/icons?i=all
 ![Demo Scan](demo.gif)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=k1rpit&label=Profile%20views&color=0e75b6&style=flat" alt="k1rpit" /> </p>
