@@ -10,7 +10,7 @@
 
 
 ## Tools & Skills
-![Tools & Skills](https://skillicons.dev/icons?i=linux,debian,kali,github,vscodium,python,markdown,obsidian)
+![Tools & Skills](https://skillicons.dev/icons?i=linux,debian,kali,github,git,vscodium,python,markdown,obsidian)
 ---
 
 ## GitHub Stats
