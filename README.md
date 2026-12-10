@@ -10,14 +10,7 @@
 
 
 ## Tools & Skills
-###  Backend & Main Language 
-![Backend & Main Language] (https://skillicons.dev/icons?i=python,markdown)
-### Main Tools 
-![Backend & Main Language] (https://skillicons.dev/icons?i=git,github,vscodium,obsidian)
-### os
-![Backend & Main Language] (https://skillicons.dev/icons?i=linux,debian,kali)
----
-![Backend & Main Language (https://skillicons.dev/icons?i=linux,debian,kali,github,git,vscodium,python,markdown,obsidian)
+![Backend & Main Language] (https://skillicons.dev/icons?i=linux,debian,kali,github,git,vscodium,python,markdown,obsidian)
 ## GitHub Stats
 
 ![data](https://github-stats-extended.vercel.app/api?username=k1rpit&theme=tokyonight&hide_rank=true)
